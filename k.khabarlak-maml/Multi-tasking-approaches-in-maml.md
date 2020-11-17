@@ -1,5 +1,4 @@
-# Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks
-Chelsea Finn, Pieter Abbeel, Sergey Levine. 2017
+# Multi-tasking approaches in maml [1]
 
 Accuracy metrics for most common few-shot datasets:
 
