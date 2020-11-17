@@ -13,19 +13,19 @@ Accuracy metrics for most common few-shot datasets:
 
 ## CIFAR-FS
 
-| Model                 | 1-shot 2-way | 5-shot 2-way | 1-shot 5-way | 5-shot 5-way |
-| --------------------- | ------------ | ------------ | ------------ | ------------ |
-| MAML (as desc in [2]) | 82.8%        | 88.3%        | 58.9%        | 71.5%        |
-| MAML (reproduced)     |              |              |              |              |
+| Model                 | 1-shot 2-way      | 5-shot 2-way      | 1-shot 5-way | 5-shot 5-way      |
+| --------------------- | ----------------- | ----------------- | ------------ | ----------------- |
+| MAML (as desc in [2]) | 82.8%             | 88.3%             | 58.9%        | 71.5%             |
+| MAML (reproduced)     | 77.0%<sup>2</sup> | 86.8%<sup>2</sup> |              | 71.3%<sup>2</sup> |
 <br/> <br/>
 
 ## MiniImageNet
 
 
-| Model             | 1-shot 2-way      | 5-shot 2-way      | 1-shot 5-way       | 5-shot 5-way       |
-| ----------------- | ----------------- | ----------------- | ------------------ | ------------------ |
-| MAML              | 74.9% [2]         | 84.4% [2]         | 48.70% [1]         | 63.11% [1]         |
-| MAML (reproduced) |                   |                   |                    |                    |
+| Model             | 1-shot 2-way      | 5-shot 2-way       | 1-shot 5-way       | 5-shot 5-way        |
+| ----------------- | ----------------- | ------------------ | ------------------ | ------------------- |
+| MAML              | 74.9% [2]         | 84.4% [2]          | 48.70% [1]         | 63.11% [1]          |
+| MAML (reproduced) |                   | 71.12%<sup>2</sup> | 47.12%<sup>2</sup> | 63.15% <sup>2</sup> |
 
 
 <br/> <br/>
@@ -37,3 +37,4 @@ Accuracy metrics for most common few-shot datasets:
 ## Notes
 
 <sup>1</sup> Batch sizes have been decreased to reduce GPU memory usage. See scripts for exact configuration  
+<sup>2</sup> Preliminary results
