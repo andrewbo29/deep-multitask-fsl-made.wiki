@@ -1,5 +1,3 @@
-# Multi-tasking approaches in maml [1]
-
 Accuracy metrics for most common few-shot datasets:
 
 ## Omniglot
