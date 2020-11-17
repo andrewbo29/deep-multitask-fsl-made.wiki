@@ -2,7 +2,7 @@ This repository contains implementation of "Simultaneous Perturbation Stochastic
 
 ## 1. Model-Agnostic Meta-Learning (Maml) [2]
 Responsible for implementation: [Konstantin Khabarlak](https://github.com/KhabarlakKonstantin)  
-Experimentation results available [[here|k.khabarlak-maml]]
+Experimentation results available [[here|k.khabarlak-maml/Multi-tasking-approaches-in-maml]]
 
 ## References
 1. Andrei Boiarov, Oleg Granichin, Olga Granichina. "Simultaneous Perturbation Stochastic Approximation for Few-Shot Learning" arXiv preprint arXiv:2006.05152 (2020).
