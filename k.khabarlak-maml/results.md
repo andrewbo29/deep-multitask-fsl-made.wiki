@@ -9,6 +9,7 @@ Accuracy metrics for most common few-shot datasets:
 | --------------------- | ------------ | ----------------- | ----------------- | ----------------- |
 | MAML (as desc in [1]) | 98.7%        | 99.9%             | 95.8%             | 98.9%             |
 | MAML (reproduced)     | 98.4%        | 99.4%<sup>1</sup> | 91.0%<sup>1</sup> | 94.4%<sup>1</sup> |
+
 <br/> <br/>
 
 ## CIFAR-FS
@@ -17,6 +18,7 @@ Accuracy metrics for most common few-shot datasets:
 | --------------------- | ----------------- | ----------------- | ------------ | ----------------- |
 | MAML (as desc in [2]) | 82.8%             | 88.3%             | 58.9%        | 71.5%             |
 | MAML (reproduced)     | 77.0%<sup>2</sup> | 86.8%<sup>2</sup> |              | 71.3%<sup>2</sup> |
+
 <br/> <br/>
 
 ## MiniImageNet
@@ -26,7 +28,6 @@ Accuracy metrics for most common few-shot datasets:
 | ----------------- | ----------------- | ------------------ | ------------------ | ------------------- |
 | MAML              | 74.9% [2]         | 84.4% [2]          | 48.70% [1]         | 63.11% [1]          |
 | MAML (reproduced) |                   | 71.12%<sup>2</sup> | 47.12%<sup>2</sup> | 63.15% <sup>2</sup> |
-
 
 <br/> <br/>
 
