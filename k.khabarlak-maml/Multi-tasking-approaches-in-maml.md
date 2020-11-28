@@ -25,6 +25,9 @@ Accuracy metrics for most common few-shot datasets:
 | ----------------- | ----------------- | ------------------ | ------------------ |
 | MAML (reproduced) | 35.1%             | 47.2%              | 51.3%              |
 
+
+<br/> <br/>
+
 ## MiniImageNet
 
 
