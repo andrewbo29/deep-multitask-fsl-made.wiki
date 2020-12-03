@@ -19,5 +19,16 @@ Accuracy metrics for few-shot datasets:
 
 <br/> <br/>
 
+## MetaOptNet
+
+
+| Dataset (5-way, 5-shot train, 5-shot test) | CIFAR-FS         | FC-100         |
+| ------------------------------------------ | ---------------- | -------------- |
+| MetaOptNet [1]                             | 84.2 ± 0.5       | - (55.5 ± 0.6) |
+| MetaOptNet (reproduced)                    | 84.1 ± 0.5       | 52.7 ± 0.6     |
+| MetaOptNet (MTL)                           | 83.8 ± 0.5       | 53.7 ± 0.6     |
+
+<br/> <br/>
+
 ## References
 1. Kwonjoon Lee, Subhransu Maji, Avinash Ravichandran, Stefano Soatto. "Meta-Learning with Differentiable Convex Optimization." arXiv preprint arXiv:1904.03758 (2019).
