@@ -14,19 +14,23 @@ Accuracy metrics for most common few-shot datasets:
 | Model                 | 1-shot 2-way      | 5-shot 2-way      | 1-shot 5-way | 5-shot 5-way      |
 | --------------------- | ----------------- | ----------------- | ------------ | ----------------- |
 | MAML (as desc in [2]) | 82.8%             | 88.3%             | 58.9%        | 71.5%             |
-| MAML (reproduced)     | 75.0%             | 87.4%             | 54.9%        | 70.1%             |
-| MAML (spsa-delta)     | 73.0%             | 84.3%             | 54.8%        | 68.2%             |
+| MAML (reproduced)     | 75.5%             | 84.8%             | 55.1%        | 70.4%             |
+| MAML (spsa-delta)     | 74.9%             | **85.7%**         | 54.2%        | 68.9%             |
+| MAML (spsa-from-sin)  | 74.3%             | 84.1%             | 54.8%        |                   |
+| MAML (sin)            | 73.6%             | 84.2%             | **55.3%**    | **70.9**          |
+| MAML (sin-rare)       | 75.0%             | **85.2%**         | 54.9%        |                   |
 
 <br/> <br/>
 
 ## FewShot-Cifar100 <sup>3</sup>
 
-| Model             | 1-shot 5-way      | 5-shot 5-way       | 10-shot 5-way      |
-| ----------------- | ----------------- | ------------------ | ------------------ |
-| MAML (reproduced) | 35.1%             | 47.2%              | 51.3%              |
-| MAML (spsa-delta) | 33.3%             | 46.1%              | 50.6%              |
-| MAML (sin)        |                   |                    | 50.6%              |
-| MAML (sin-rare)   |                   |                    | 51.8               |
+| Model                | 1-shot 5-way      | 5-shot 5-way       | 10-shot 5-way      |
+| -------------------- | ----------------- | ------------------ | ------------------ |
+| MAML (reproduced)    | 34.1%             | 46.8%              | 51.5%              |
+| MAML (spsa-delta)    | 33.6%             | 45.5%              | 49.2%              |
+| MAML (spsa-from-sin) |                   |                    |                    |
+| MAML (sin)           | **34.7%**         | **46.9%**          | **51.8**           |
+| MAML (sin-rare)      |                   |                    |                    |
 
 ## MiniImageNet
 
