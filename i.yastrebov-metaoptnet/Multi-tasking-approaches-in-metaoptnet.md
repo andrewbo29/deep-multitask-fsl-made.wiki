@@ -25,8 +25,8 @@ Accuracy metrics for few-shot datasets:
 | Dataset (5-way, 5-shot train, 5-shot test) | CIFAR-FS         | FC-100         |
 | ------------------------------------------ | ---------------- | -------------- |
 | MetaOptNet [1]                             | 84.2 ± 0.5       | - (55.5 ± 0.6) |
-| MetaOptNet (reproduced)                    | 84.1 ± 0.5       | 52.7 ± 0.6     |
-| MetaOptNet (MTL)                           | 83.8 ± 0.5       | 53.7 ± 0.6     |
+| MetaOptNet (reproduced)                    | 84.1 ± 0.5       | 53.9 ± 0.6     |
+| MetaOptNet (MTL)                           | 84.6 ± 0.5       | 53.9 ± 0.6     |
 
 <br/> <br/>
 
