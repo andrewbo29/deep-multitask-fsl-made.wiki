@@ -26,7 +26,7 @@ Accuracy metrics for few-shot datasets:
 | ------------------------------------------ | ---------------- | -------------- |
 | MetaOptNet [1]                             | 84.2 ± 0.5       | - (55.5 ± 0.6) |
 | MetaOptNet (reproduced)                    | 84.1 ± 0.5       | 53.9 ± 0.6     |
-| MetaOptNet (MTL)                           | 84.6 ± 0.5       | 53.9 ± 0.6     |
+| MetaOptNet (MTL)                           | 84.6 ± 0.5       | 54.7 ± 0.6     |
 
 <br/> <br/>
 
