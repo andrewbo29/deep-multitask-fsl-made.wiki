@@ -9,6 +9,7 @@ Accuracy metrics for most common few-shot datasets:
 
 <br/> <br/>
 
+
 ## CIFAR-FS
 
 |  #  | Model                      | 1-shot 2-way      | 5-shot 2-way      | 1-shot 5-way | 5-shot 5-way      |
@@ -24,6 +25,7 @@ Accuracy metrics for most common few-shot datasets:
 | 08  | MAML (spsa-from-base)      | 74.5%             | 86.6%             | **54.6%**    | 70.9%             |
 | 09  | MAML (spsa-track-base)     | 72.6%             | 86.7%             | 54.3%        | 70.0%             |
 | 10  | MAML (sin-from-base)       | 74.6%             | 85.8%             | 54.3%        | **72.3%**         |
+| 11  | MAML (spsa-per-class-base) | 74.1%             | 87.2%             | 54.4%        | **72.6%**         |
 
 <br/> <br/>
 
@@ -41,6 +43,9 @@ Accuracy metrics for most common few-shot datasets:
 | 08  | MAML (spsa-from-base)      | 36.4%             | 48.9%              | **55.6%**          |
 | 09  | MAML (spsa-track-base)     | 36.0%             | **50.0%**          | **56.0%**          |
 | 10  | MAML (sin-from-base)       | 36.3%             | 49.0%              | 54.3%              |
+| 11  | MAML (spsa-per-class-base) | 35.9%             | 49.0%              | 54.6%              |
+
+<br/> <br/>
 
 
 ## MiniImageNet
