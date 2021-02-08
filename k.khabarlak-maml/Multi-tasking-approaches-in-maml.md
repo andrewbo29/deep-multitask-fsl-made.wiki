@@ -26,6 +26,10 @@ Accuracy metrics for most common few-shot datasets:
 | 09  | spsa-track-base            | 72.6%             | 86.7%             | 54.3%        | 70.0%             |
 | 10  | sin-from-base              | 74.6%             | 85.8%             | 54.3%        | **72.3%**         |
 | 11  | spsa-per-class-base        | 74.1%             | 87.2%             | 54.4%        | **72.6%**         |
+| 12  | coarse-sampling-from-base  | 73.8%             | 85.3%             | 54.1%        | 70.1%             |
+| 13  | coarse-spsa-from-base      | 74.3%             | 84.1%             | **54.6%**    | 71.1%             |
+| 14  | coarse-sin-from-base       | 73.9%             | 84.2%             | 53.6%        | **71.2%**         |
+| 15  | coarse-spsa-tr-gl-base     | 74.0%             | 83.8%             | **54.6%**    | 69.9%             |
 
 <br/> <br/>
 
@@ -44,6 +48,12 @@ Accuracy metrics for most common few-shot datasets:
 | 09  | spsa-track-base            | 36.0%             | **50.0%**          | **56.0%**          |
 | 10  | sin-from-base              | 36.3%             | 49.0%              | 54.3%              |
 | 11  | spsa-per-class-base        | 35.9%             | 49.0%              | 54.6%              |
+| 12  | coarse-sampling-from-base  | 35.3%             | 50.1%              | **54.8%**          |
+| 13  | coarse-spsa-from-base      | **36.6%**         | 49.6%              | **55.7%**          |
+| 14  | coarse-sin-from-base       | 35.5%             | 49.1%              | 53.8%              |
+| 15  | coarse-spsa-tr-gl-base     | 36.0%             | 49.5%              | 52.9%              |
+| 16  | coarse-spsa                | 35.7%             | 48.9%              | 53.7%              |
+| 17  | spsa-per-class             | **36.5%**         | 48.8%              | **54.9%**          |
 
 
 <br/> <br/>
