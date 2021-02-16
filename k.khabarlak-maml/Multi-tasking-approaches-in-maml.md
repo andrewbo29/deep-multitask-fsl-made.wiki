@@ -30,6 +30,8 @@ Accuracy metrics for most common few-shot datasets:
 | 13  | coarse-spsa-from-base      | 74.3%             | 84.1%             | **54.6%**    | 71.1%             |
 | 14  | coarse-sin-from-base       | 73.9%             | 84.2%             | 53.6%        | **71.2%**         |
 | 15  | coarse-spsa-tr-gl-base     | 74.0%             | 83.8%             | **54.6%**    | 69.9%             |
+| 16  | coarse-spsa                | 73.9%             | 83.3%             | 53.3%        | 69.0%             |
+| 17  | spsa-per-class             | **76.1%**         | 87.4%             | 54.1%        | 70.1%             |
 
 <br/> <br/>
 
