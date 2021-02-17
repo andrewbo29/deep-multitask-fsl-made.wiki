@@ -32,6 +32,7 @@ Accuracy metrics for most common few-shot datasets:
 | 15  | coarse-spsa-tr-gl-base     | 74.0%             | 83.8%             | **54.6%**    | 69.9%             |
 | 16  | coarse-spsa                | 73.9%             | 83.3%             | 53.3%        | 69.0%             |
 | 17  | spsa-per-class             | **76.1%**         | 87.4%             | 54.1%        | 70.1%             |
+| 18  | spsa-per-coarse-base       | 73.2%             | **87.6%**         | **54.8%**    | **71.5%**         |
 
 <br/> <br/>
 
@@ -56,6 +57,7 @@ Accuracy metrics for most common few-shot datasets:
 | 15  | coarse-spsa-tr-gl-base     | 36.0%             | 49.5%              | 52.9%              |
 | 16  | coarse-spsa                | 35.7%             | 48.9%              | 53.7%              |
 | 17  | spsa-per-class             | **36.5%**         | 48.8%              | **54.9%**          |
+| 18  | spsa-per-coarse-base       | **36.5%**         | 49.4%              | 54.3%              |
 
 
 <br/> <br/>
