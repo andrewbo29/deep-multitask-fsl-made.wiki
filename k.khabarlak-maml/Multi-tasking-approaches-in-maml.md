@@ -70,7 +70,7 @@ Accuracy metrics for most common few-shot datasets:
 | 21  | spsa-per-coarse-class      | N/A               | N/A                | 53.6%              |
 | 22  | spsa-per-coarse-skip-base  | 35.9%             | **50.8%**          | 54.3%              |
 | 23  | 18+fixed-alpha-beta        | 35.9%             | 48.4%              | **55.1%**          |
-| 24  | 08+fixed-alpha-beta        | 36.8%             | 49.1%              | 54.3%              |
+| 24  | 08+fixed-alpha-beta        | **36.8%**         | 49.1%              | 54.3%              |
 | 25  | 09+fixed-alpha-beta        | **38.3%**         | 49.5%              | **54.8%**          |
 
 
