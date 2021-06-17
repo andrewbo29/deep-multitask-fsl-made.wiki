@@ -1,4 +1,25 @@
-Accuracy metrics for most common few-shot datasets:
+# Top Results
+
+## Overall
+
+### CIFAR-FS
+
+| Description                | 1-shot 2-way              | 5-shot 2-way                 | 1-shot 5-way                 | 5-shot 5-way           |
+| -------------------------- | ------------------------- | ---------------------------- | ---------------------------- | ---------------------- |
+| reproduced                 | 74.8%                     | 87.4%                        | 54.5%                        | 71.1%                  |
+| spsa-best                  | 76.4%                     | 88.0%                        | 55.5%                        | 72.6%                  |
+| improvement                | +1.6%                     | +0.6%                        | +1.0%                        | +1.5%                  |
+| which run                  | 67-08+weight-norm-100     | 18+weight-norm-100           | 22-spsa-per-coarse-skip-base | 11-spsa-per-class-base |
+
+### FewShot-Cifar100
+
+| Description                | 1-shot 5-way              | 5-shot 5-way                 | 10-shot 5-way         |
+| -------------------------- | ------------------------- | ---------------------------- | --------------------- |
+| reproduced                 | 36.4%                     | 49.8%                        | 54.7%                 |
+| spsa-best                  | 38.3%                     | 50.8%                        | 56.3%                 |
+| improvement                | +1.9%                     | +1.0%                        | +1.6%                 |
+| which run                  | 25-09+alpha=0.07,beta=5.0 | 22-spsa-per-coarse-skip-base | 70-67+step=7,mult=0.3 |
+
 
 ## Omniglot
 
@@ -41,6 +62,13 @@ Accuracy metrics for most common few-shot datasets:
 | 24  | 08+alpha=0.07, beta=5.0    | **75.2%**         | 86.7%             | 53.4%        | **72.0%**         |
 | 25  | 09+alpha=0.07, beta=5.0    | 73.4%             | 86.9%             | 52.8%        | **71.4%**         |
 | 26  | spsa-per-coarse-skip       | **75.9%**         | 85.4%             | 53.3%        | 69.3%             |
+| 60  | 25+weight-norm-100         | 74.5%             | 87.2%             | 54.0%        | **71.3%**         |
+| 66  | 18+weight-norm-100         | 74.4%             | **88.0%**         | 54.3%        | **71.7%**         |
+| 67  | 08+weight-norm-100         | **76.4%**         | **87.9%**         | **54.7%**    | **71.4%**         |
+| 68  | 09+weight-norm-100         | 72.3%             | 86.5%             | 53.7%        | 71.0%             |
+| 69  | 66+step=7,mult=0.3         | **75.1%**         | 86.4%             | 53.7%        | 70.6%             |
+| 70  | 67+step=7,mult=0.3         | 74.5%             | 87.2%             | **54.7%**    | **71.5%**         |
+| 71  | 68+step=7,mult=0.3         | **75.5%**         | 86.5%             | **54.9%**    | **72.2%**         |
 
 <br/> <br/>
 
@@ -116,6 +144,9 @@ Accuracy metrics for most common few-shot datasets:
 | 66  | 18+weight-norm-100         | 36.1%             | 49.5%              | 54.3%              |
 | 67  | 08+weight-norm-100         | **36.6%**         | 49.2%              | **54.8%**          |
 | 68  | 09+weight-norm-100         | **37.1%**         | 49.4%              | 54.7%              |
+| 69  | 66+step=7,mult=0.3         | 36.1%             | 47.8%              | **55.0%**          |
+| 70  | 67+step=7,mult=0.3         | 34.8%             | 49.8%              | **56.3%**          |
+| 71  | 68+step=7,mult=0.3         | **37.6%**         | **50.4%**          | **55.3%**          |
 
 
 <br/> <br/>
