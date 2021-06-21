@@ -27,7 +27,7 @@ Accuracy metrics for few-shot datasets:
 | spsa tracking a=0.07, b=5              | 35.23±0.53%       | 48.76±0.56%        | 55.27±0.57%        |
 | spsa tracking a=0.07, b=5 decrease     | 35.81±0.53%       | 49.62±0.55%        | 55.71±0.58%        |
 | spsa half epoch                        | 36.02±0.55%       | 49.14±0.56%        |                    |
-| gradient weights                       | 34.92±0.54%       | 48.39±0.56%        | 54.32±0.59%        |
+| gradient weights                       | **35.88±0.55%**   | **49.41±0.54%**    | 54.29±0.53%        |
 
 <br/> <br/>
 
