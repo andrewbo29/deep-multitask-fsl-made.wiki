@@ -7,9 +7,9 @@
 | Description                | 1-shot 2-way              | 5-shot 2-way                 | 1-shot 5-way                 | 5-shot 5-way           |
 | -------------------------- | ------------------------- | ---------------------------- | ---------------------------- | ---------------------- |
 | reproduced                 | 74.8%                     | 87.4%                        | 54.5%                        | 71.1%                  |
-| spsa-best                  | 76.4%                     | 88.0%                        | 55.5%                        | 72.6%                  |
-| improvement                | +1.6%                     | +0.6%                        | +1.0%                        | +1.5%                  |
-| which run                  | 67-08+weight-norm-100     | 18+weight-norm-100           | 22-spsa-per-coarse-skip-base | 11-spsa-per-class-base |
+| spsa-best                  | 76.8%                     | 88.0%                        | 55.5%                        | 72.6%                  |
+| improvement                | +2.0%                     | +0.6%                        | +1.0%                        | +1.5%                  |
+| which run                  | 74-71+min-weight-0.1      | 66-18+weight-norm-100        | 22-spsa-per-coarse-skip-base | 11-spsa-per-class-base |
 
 ### FewShot-Cifar100
 
@@ -18,7 +18,18 @@
 | reproduced                 | 36.4%                     | 49.8%                        | 54.7%                 |
 | spsa-best                  | 38.3%                     | 50.8%                        | 56.3%                 |
 | improvement                | +1.9%                     | +1.0%                        | +1.6%                 |
-| which run                  | 25-09+alpha=0.07,beta=5.0 | 22-spsa-per-coarse-skip-base | 70-67+step=7,mult=0.3 |
+| which run                  | 25-09+alpha=0.07,beta=5.0 | 22-spsa-per-coarse-skip-base | 74-71+min-weight-0.1  |
+
+
+### MiniImageNet
+
+| Description                | 1-shot 2-way              | 5-shot 2-way                 | 1-shot 5-way                 | 5-shot 5-way           |
+| -------------------------- | ------------------------- | ---------------------------- | ---------------------------- | ---------------------- |
+| reproduced                 | 73.2%                     | 83.6%                        | 45.9%                        | 63.4%                  |
+| spsa-best                  | 75.5%                     | 84.5%                        | 48.0%                        | 64.0%                  |
+| improvement                | +2.3%                     | +0.9%                        | +2.1%                        | +0.6%                  |
+| which run                  | 25-09+alpha=0.07,beta=5.0 | 67-08+weight-norm-100        | 67-08+weight-norm-100        | 67-08+weight-norm-100  |
+
 
 ## Detailed Info
 
