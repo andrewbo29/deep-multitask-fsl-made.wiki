@@ -16,7 +16,7 @@ Accuracy metrics for few-shot datasets:
 | spsa base decrease both                | **59.69±0.76%**   | **76.64±0.54%**    | 80.07±0.51%        |
 | spsa tracking                          | **59.08±0.76%**   | 76.12±0.55%        | **80.54±0.51%**    |
 | spsa tracking base decrease both       | **59.18±0.75%**   | **76.74±0.58%**    | **80.61±0.49%**    |
-| spsa tracking a=0.01, b=5              | **59.82±0.74%**   | **76.51±0.57%**    |                    |
+| spsa tracking a=0.01, b=5              | **59.82±0.74%**   | **76.51±0.57%**    | **80.33±0.51%**    |
 | spsa tracking a=0.01, b=5 decrease     | **59.20±0.74%**   |                    |                    |
 
 ## FC-100 5-way
