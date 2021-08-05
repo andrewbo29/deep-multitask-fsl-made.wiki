@@ -19,7 +19,7 @@ Accuracy metrics for few-shot datasets:
 | --tracking --alpha 0.07 --beta 5                  | **59.82±0.74%**   | **76.51±0.57%**    | **80.33±0.51%**    |
 | --tracking --alpha 0.01 --beta 5 --decrease-alpha | **59.20±0.75%**   | **76.65±0.56%**    |                    |
 | --coarse --super-coarse                           | **59.10±0.76%**   | 76.21±0.55%        | 79.85±0.52%        |
-| --half-spsa                                       | **59.31±0.75%**   |                    | 79.96±0.53%        |
+| --half-spsa                                       | **59.31±0.75%**   | **76.70±0.58%**    | 79.96±0.53%        |
 | --train-weights --train-weights-layer             | **59.39±0.76%**   | 76.00±0.54%        | 79.94±0.52%        |
 | --train-weights --train-weights-opt               | **59.77±0.77%**   | 76.43±0.54%        | **80.63±0.51%**    |
 
@@ -43,7 +43,8 @@ Accuracy metrics for few-shot datasets:
 | spsa tracking a=0.07, b=5 decrease     | **35.81±0.53%**   | **49.30±0.56%**    | 53.64±0.56%        |
 | spsa coarse                            | **35.88±0.55%**   | **49.04±0.57%**    | 53.86±0.56%        |
 | spsa half epoch                        | **35.98±0.55%**   | 48.79±0.55%        | **55.08±0.57%**    |
-| gradient weights                       | **35.88±0.55%**   | **49.41±0.54%**    | 54.29±0.53%        |
+| --train-weights --train-weights-layer  | 35.54±0.54%       | 48.59±0.56%        | 54.07±0.56%        |
+| --train-weights --train-weights-opt    |                   | 48.74±0.56%        | **55.60±0.57%**    |
 
 <br/> <br/>
 
@@ -57,6 +58,15 @@ Accuracy metrics for few-shot datasets:
 | MetaOptNet (MTL)                           | 84.6 ± 0.5       | 54.7 ± 0.6     |
 
 <br/> <br/>
+
+## MiniImageNet
+
+| Model                      | 1-shot 2-way      | 5-shot 2-way       | 1-shot 5-way       | 5-shot 5-way        |
+| -------------------------- | ----------------- | ------------------ | ------------------ | ------------------- |
+| --pretrain 60              |                   |                    | 50.02±0.66%        | 67.42±0.53%         |
+|                            |                   |                    | 49.79±0.62%        | 67.29±0.53%         |
+| --tracking                 |                   |                    | **50.06±0.64%**    | **67.58±0.54%**     |
+
 
 ## References
 1. Kwonjoon Lee, Subhransu Maji, Avinash Ravichandran, Stefano Soatto. "Meta-Learning with Differentiable Convex Optimization." arXiv preprint arXiv:1904.03758 (2019).
