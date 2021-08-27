@@ -22,6 +22,8 @@ Accuracy metrics for few-shot datasets:
 | --half-spsa                                       | **59.31±0.75%**   | **76.70±0.58%**    | 79.96±0.53%        |
 | --train-weights --train-weights-layer             | **59.39±0.76%**   | 76.00±0.54%        | 79.94±0.52%        |
 | --train-weights --train-weights-opt               | **59.77±0.77%**   | 76.43±0.54%        | **80.63±0.51%**    |
+| --coarse-weights --episodes-per-batch 4           |                   | 73.37±0.60%        |                    |
+
 
 
 ## FC-100 5-way
